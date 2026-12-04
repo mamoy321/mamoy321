@@ -157,18 +157,6 @@
 <br/>
 <br/>
 
-
-<br/>
-<br/>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/contributions-light.svg">
-  <img src="./assets/contributions-dark.svg" alt="GitHub Contributions Interactive Grid" width="100%" />
-</picture>
-
-<br/>
-
 <picture>
   <img src="./assets/pacman-dark.svg" alt="Pac-Man Arcade" width="100%" />
 </picture>
