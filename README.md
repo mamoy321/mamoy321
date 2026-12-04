@@ -170,7 +170,6 @@
 <br/>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/pacman-dark.svg">
   <img src="./assets/pacman-dark.svg" alt="Pac-Man Arcade" width="100%" />
 </picture>
 
